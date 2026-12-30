@@ -540,6 +540,7 @@ pub(super) const STARTS: &[Start] = &[
         store: Store::Menu,
         values: &[
             ("", "menu.value.default"),
+            ("3072", "3072 MB"),
             ("4096", "4096 MB"),
             ("6144", "6144 MB"),
             ("8192", "8192 MB"),

@@ -1024,7 +1024,7 @@ may make the same one at once; the first in stays), and each of the engine's sha
 | `DARNER_PC_RENDER_PREPARE=0` | the start does not look whether pipelines are missing, and compiles none before play |
 | `DARNER_PC_RENDER_KEEP=0` | compiled pipelines are neither kept nor used from disk |
 | `DARNER_PC_RENDER_PIPELINES=<n>` | so many pipeline states stay at the most, whatever memory the PC has (few of them: a test of taking away and making again) |
-| `DARNER_CARD_BUDGET_MB=<n>` | the game takes no more of the card's memory than this (4096, 6144, 8192, 10240, 12288) |
+| `DARNER_CARD_BUDGET_MB=<n>` | the game takes no more of the card's memory than this (3072, 4096, 6144, 8192, 10240, 12288) |
 | `DARNER_RRB=1` | textures of the files that the card has no room for lie in the PC's memory |
 | `DARNER_PIPELINE_RELEASE=0` | no pipeline state is taken away while the game runs, however many there are |
 | `DARNER_FOG_FILTER=1` | the pattern in fog and smoke is evened out (`smooth/fog.rs`) |
